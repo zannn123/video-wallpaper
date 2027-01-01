@@ -16,6 +16,10 @@ Windows 11, 64-bit Intel or AMD. Tested on one laptop only: Windows 11 version 2
 - Depth effect included; it runs on your own laptop, once per wallpaper.
 - The app itself does not go online. The web search in the app grid opens your browser.
 
+## Set-up
+
+The first start shows "Setting up your desktop" and ticks off each part once it really works. The version is at the bottom of the window. If a part does not work on your Windows, open **Taskbar > Copy report** and send that text; it holds no names, window titles or files.
+
 ## Update
 
 Download and run the newer installer, then click **Update**. Nothing has to be uninstalled; wallpapers and settings stay.
