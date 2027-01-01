@@ -12,7 +12,7 @@ Windows 11, 64-bit Intel or AMD. Tested on one laptop only: Windows 11 version 2
 
 - The app is not signed, so Windows may say "Windows protected your PC". Only continue if you trust where you got it.
 - The installer can set up the whole look: dock, control center, app grid and clock. These change the real taskbar and Start menu by loading a small part of this app into them, so antivirus programs may object. Each part can be switched off in the app.
-- While the dock is on, the search box, Task View and Widgets are hidden and the taskbar is centred. Your own settings come back when you switch it off.
+- While the dock is on, the search box, Task View and Widgets are hidden, the taskbar is centred and Windows' Transparency effects are on (the frosted glass needs them). Your own settings come back when you switch it off.
 - Depth effect included; it runs on your own laptop, once per wallpaper.
 - The app itself does not go online. The web search in the app grid opens your browser.
 
