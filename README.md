@@ -2,7 +2,7 @@
 
 Video or photo as a live wallpaper for Windows 11, with a clock, a dock and a control center.
 
-**[Download VideoWallpaperSetup.exe](https://github.com/zannn123/video-wallpaper/releases/latest/download/VideoWallpaperSetup.exe)** (24 MB, no administrator rights needed)
+**[Download VideoWallpaperSetup.exe](https://github.com/zannn123/video-wallpaper/releases/latest/download/VideoWallpaperSetup.exe)** (27 MB, no administrator rights needed)
 
 ## Needs
 
@@ -11,9 +11,15 @@ Windows 11, 64-bit Intel or AMD. Tested on one laptop only: Windows 11 version 2
 ## Good to know
 
 - The app is not signed, so Windows may say "Windows protected your PC". Only continue if you trust where you got it.
-- Dock, control center and app grid change the real taskbar and Start menu by loading a small part of this app into them. Antivirus programs may object to that. On Windows versions that were not tested they start switched off. Try the wallpaper first, then switch them on one at a time.
+- The installer can set up the whole look: dock, control center, app grid and clock. These change the real taskbar and Start menu by loading a small part of this app into them, so antivirus programs may object. Each part can be switched off in the app.
+- While the dock is on, the search box, Task View and Widgets are hidden and the taskbar is centred. Your own settings come back when you switch it off.
+- Depth effect included; it runs on your own laptop, once per wallpaper.
 - The app itself does not go online. The web search in the app grid opens your browser.
+
+## Update
+
+Download and run the newer installer, then click **Update**. Nothing has to be uninstalled; wallpapers and settings stay.
 
 Remove it under Settings > Apps > Installed apps.
 
-Third-party parts: Depth Anything V2 Small (Apache 2.0), ONNX Runtime header (MIT). Licences are installed with the app.
+Third-party parts: Depth Anything V2 Small (Apache 2.0), ONNX Runtime (MIT), Microsoft Visual C++ runtime. Licences are installed with the app.
