@@ -16,6 +16,13 @@ Windows 11, 64-bit Intel or AMD. Tested on one laptop only: Windows 11 version 2
 - Depth effect included; it runs on your own laptop, once per wallpaper.
 - The app itself does not go online. The web search in the app grid opens your browser.
 
+## Optimize tab
+
+- Shows memory, disk and which programs start with Windows, each with a switch. Antivirus programs stay on.
+- **Clean now** deletes only old leftovers: temporary files, crash files and error reports older than 7 days, and used installers older than 30 days. Folders of other programs, files in use and your documents are never touched.
+- **Clean weekly** does the same by itself, while plugged in and nobody uses the laptop. It is on by default, starts a week after installing, and can be switched off.
+- Apps that came with Windows are only removed when you click Remove and confirm.
+
 ## Set-up
 
 The first start shows "Setting up your desktop" and ticks off each part once it really works. The version is at the bottom of the window. If a part does not work on your Windows, open **Taskbar > Copy report** and send that text; it holds no names, window titles or files.
